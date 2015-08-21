@@ -2,7 +2,7 @@
 
 ----
 
-*Changes in SearchGUI 2.0.0 (Coming soon...):*
+**Changes in SearchGUI 2.0.0 (Coming soon...):**
 
  * NEW FEATURE: Added support for Andromeda. (beta)
 
@@ -24,13 +24,13 @@
 
 ----
 
-*Changes in SearchGUI 1.30.1 (June 30. 2015):*
+**Changes in SearchGUI 1.30.1 (June 30. 2015):**
 
  * BUG FIX: Removed test code.
 
 ----
 
-*Changes in SearchGUI 1.30.0 (June 30. 2015):*
+**Changes in SearchGUI 1.30.0 (June 30. 2015):**
 
  * NEW FEATURE: Added support for raw files as input to SearchGUI via  PRIDE Reshake.
 
@@ -40,7 +40,7 @@
 
 ----
 
-*Changes in SearchGUI 1.29.0 (June 21. 2015):*
+**Changes in SearchGUI 1.29.0 (June 21. 2015):**
 
  * NEW FEATURE: Added pre-processing of raw files using msConvert. 
 
@@ -52,13 +52,13 @@
 
 ----
 
-*Changes in SearchGUI 1.28.1 (June 6. 2015):*
+**Changes in SearchGUI 1.28.1 (June 6. 2015):**
 
  * LIBRARY UPDATE: Updated utilities to version 3.49.7.
 
 ----
 
-*Changes in SearchGUI 1.28.0 (June 2. 2015):*
+**Changes in SearchGUI 1.28.0 (June 2. 2015):**
 
  * FEATURE IMPROVEMENT: Updated MS Amanda to version 1.0.0.4850 for Windows and version 1.0.0.4851 for Linux/Mac.
   * Fixing a bug where n-terminal modifications targeting a specific amino acid caused MS Amanda to crash.
@@ -71,7 +71,7 @@
 
 ----
 
-*Changes in SearchGUI 1.27.4 (May 16. 2015):*
+**Changes in SearchGUI 1.27.4 (May 16. 2015):**
 
  * FEATURE IMPROVEMENT: Added support for parsing UniRef headers.
 
@@ -79,7 +79,7 @@
 
 ----
 
-*Changes in SearchGUI 1.27.3 (May 12. 2015):*
+**Changes in SearchGUI 1.27.3 (May 12. 2015):**
 
  * FEATURE IMPROVEMENT: Leading and trailing white space is now removed before parsing FASTA headers.
 
@@ -87,7 +87,7 @@
 
 ----
 
-*Changes in SearchGUI 1.27.2 (April 25. 2015):
+**Changes in SearchGUI 1.27.2 (April 25. 2015):**
 
  * BUG FIX: Corrected bugs in the setting of temporary folders.
  * BUG FIX: Fixed a bug in the CV term mapping for pyro-cmc.
@@ -96,7 +96,7 @@
 
 ----
 
-*Changes in SearchGUI 1.27.1 (April 13. 2015):
+**Changes in SearchGUI 1.27.1 (April 13. 2015):**
 
  * FEATURE IMPROVEMENT: Updated MS Amanda to version 1.0.0.4484 for Windows and version 1.0.0.4458 for Linux/Mac.
   * Fixing an issue with the test for FASTA file file name length.
@@ -105,7 +105,7 @@
 
 ----
 
-*Changes in SearchGUI 1.27.0 (April 11. 2015):
+**Changes in SearchGUI 1.27.0 (April 11. 2015):**
 
  * FEATURE IMPROVEMENT: Updated MS Amanda to version 1.0.0.4456 for Windows and version 1.0.0.4457 for Linux/Mac.
   * Adding a low memory option.
@@ -122,13 +122,13 @@
 
 ----
 
-*Changes in SearchGUI 1.26.6 (March 30. 2015):
+**Changes in SearchGUI 1.26.6 (March 30. 2015):**
 
  * BUG FIX: Fixed bugs related to running in command line mode on systems without an X11 DISPLAY.
 
 ----
 
-*Changes in SearchGUI 1.26.5 (March 26. 2015):
+**Changes in SearchGUI 1.26.5 (March 26. 2015):**
 
  * FEATURE IMPROVEMENT: Updated the Ensembl mappings to Ensembl 79.
  * FEATURE IMPROVEMENT: Updated Ensembl Genomes to version 26.
@@ -141,7 +141,7 @@
 
 ----
 
-*Changes in SearchGUI 1.26.4 (March 11. 2015):
+**Changes in SearchGUI 1.26.4 (March 11. 2015):**
 
  * FEATURE IMPROVEMENT: Added a check for supported MyriMatch and Tide  output formats if PeptideShaker is selected.
 
@@ -154,7 +154,7 @@
 
 ----
 
-*Changes in SearchGUI 1.26.3 (February 21. 2015):
+**Changes in SearchGUI 1.26.3 (February 21. 2015):**
 
  * BUG FIX: The enzyme is now set for Tide, instead of always defaulting to trypsin.
  * BUG FIX: Tide can now be run without any PTMs.
@@ -164,13 +164,13 @@
 
 ----
 
-*Changes in SearchGUI 1.26.2 (February 18. 2015):
+**Changes in SearchGUI 1.26.2 (February 18. 2015):**
 
  * BUG FIX: Fixed bugs for the setting of the default search engine locations (for OMSSA and X!Tandem) in the command line mode.
 
 ----
 
-*Changes in SearchGUI 1.26.1 (February 17. 2015):
+**Changes in SearchGUI 1.26.1 (February 17. 2015):**
 
  * BUG FIX: Renamed the default X!Tandem folder into XTandem, as '!' is not allowed in paths on Linux.
 
@@ -178,7 +178,7 @@
 
 ----
 
-*Changes in SearchGUI 1.26.0 (February 16. 2015):
+**Changes in SearchGUI 1.26.0 (February 16. 2015):**
 
  * FEATURE IMPROVEMENT: Fixed an issue with using high resolution data in Tide. (Could also affect Comet results.)
 
@@ -187,7 +187,7 @@
 ----
 
 
-*Changes in SearchGUI 1.25.7 (February 11. 2015):
+**Changes in SearchGUI 1.25.7 (February 11. 2015):**
 
  * FEATURE IMPROVEMENT: Improved the command line error handling.
 
@@ -197,31 +197,31 @@
 
 ----
 
-*Changes in SearchGUI 1.25.6 (February 4. 2015):
+**Changes in SearchGUI 1.25.6 (February 4. 2015):**
 
  * BUG FIX: Fixed a bug where the adding of decoys also removed the target sequences.
 
 ----
 
-*Changes in SearchGUI 1.25.5 (February 2. 2015):
+**Changes in SearchGUI 1.25.5 (February 2. 2015):**
 
  * BUG FIX: Removed GUI code from the process builders.
 
 ----
 
-*Changes in SearchGUI 1.25.4 (January 30. 2015):
+**Changes in SearchGUI 1.25.4 (January 30. 2015):**
 
  * BUG FIX: Corrected the default paths to the search engines.
 
 ----
 
-*Changes in SearchGUI 1.25.3 (January 29. 2015):
+**Changes in SearchGUI 1.25.3 (January 29. 2015):**
 
  * BUG FIX: The command line now works again.
 
 ----
 
-*Changes in SearchGUI 1.25.2 (January 29. 2015):
+**Changes in SearchGUI 1.25.2 (January 29. 2015):**
 
  * BUG FIX: Fixed a bug where neutral losses and reporter ions for user defined modifications disappeared.
 
@@ -229,7 +229,7 @@
 
 ----
 
-*Changes in SearchGUI 1.25.1 (January 29. 2015):
+**Changes in SearchGUI 1.25.1 (January 29. 2015):**
 
  * NEW FEATURE: Added pepXML as an output option for OMSSA.
 
@@ -240,7 +240,7 @@
 
 ----
 
-*Changes in SearchGUI 1.25.0 (January 23. 2015):
+**Changes in SearchGUI 1.25.0 (January 23. 2015):**
 
  * NEW FEATURE: Added support for Tide. (beta)
 
@@ -256,7 +256,7 @@
 
 ----
 
-*Changes in SearchGUI 1.24.0 (January 10. 2015):*
+**Changes in SearchGUI 1.24.0 (January 10. 2015):**
 
  * FEATURE IMPROVEMENT: Updated MS-GF+ to version "Beta (v10282) (12/19/2014)".
   * Fixing an issue with parsing mgf files where scan numbers are not numbers.
@@ -277,7 +277,7 @@
 
 ----
 
-*Changes in SearchGUI 1.23.3 (November 27. 2014):*
+**Changes in SearchGUI 1.23.3 (November 27. 2014):**
 
  * FEATURE IMPROVEMENT: Updated MS Amanda to version 1.0.0.3764 for Windows and 1.0.0.3675 for Linux/Mac.
   * no output file generated if the search fails
@@ -291,13 +291,13 @@
 
 ----
 
-*Changes in SearchGUI 1.23.2 (November 18. 2014):*
+**Changes in SearchGUI 1.23.2 (November 18. 2014):**
 
  * BUG FIX: Fixed a bug in adding decoy sequences to FASTA files containing headers without descriptions.
 
 ----
 
-*Changes in SearchGUI 1.23.1 (November 17. 2014):*
+**Changes in SearchGUI 1.23.1 (November 17. 2014):**
 
  * FEATURE IMPROVEMENT: Updated Ensembl Genomes to version 24, adding Zootermopsis nevadensis.
  * FEATURE IMPROVEMENT: Added a check for if SearchGUI is started from within a zip file.
@@ -309,7 +309,7 @@
 
 ----
 
-*Changes in SearchGUI 1.23.0 (November 14. 2014):*
+**Changes in SearchGUI 1.23.0 (November 14. 2014):**
 
  * NEW FEATURE: MS Amanda is now supported on Mac.
   * Requires that [http://www.mono-project.com Mono] is installed.
@@ -320,13 +320,13 @@
 
 ----
 
-*Changes in SearchGUI 1.22.2 (October 30. 2014):*
+**Changes in SearchGUI 1.22.2 (October 30. 2014):**
 
  * BUG FIX: Fixed a bug in the handling of variable modifications for X!Tandem. 
 
 ----
 
-*Changes in SearchGUI 1.22.1 (October 26. 2014):*
+**Changes in SearchGUI 1.22.1 (October 26. 2014):**
 
  * BUG FIX: Fixed a bug in the auto update feature. 
  * BUG FIX: Fixed some backward compatibility issues.
@@ -335,7 +335,7 @@
 
 ----
 
-*Changes in SearchGUI 1.22.0 (October 23. 2014):*
+**Changes in SearchGUI 1.22.0 (October 23. 2014):**
 
  * NEW FEATURE: Added support for Comet.
  * NEW FEATURE: Updated MS Amanda to version 1.0.0.3585: 
@@ -358,7 +358,7 @@
 
 ----
 
-*Changes in SearchGUI 1.21.0 (September 19. 2014):*
+**Changes in SearchGUI 1.21.0 (September 19. 2014):**
 
  * FEATURE IMPROVEMENT: In MyriMatch the MonoisotopeAdjustmentSet parameter is now automatically set to 0 when the MonoPrecursorMzTolerance is wide (as defined by MyriMatch).
  * FEATURE IMPROVEMENT: Added quotation marks so that the MyriMatch, MS-GF+ and MS Amanda command lines printed to the log file can be run directly from the command line.
@@ -369,7 +369,7 @@
 
 ----
 
-*Changes in SearchGUI 1.20.8 (September 8. 2014):*
+**Changes in SearchGUI 1.20.8 (September 8. 2014):**
 
  * FEATURE IMPROVEMENT: Improved the parsing of headers of type genome translated to protein sequence.
 
@@ -377,7 +377,7 @@
 
 ----
 
-*Changes in SearchGUI 1.20.7 (August 30. 2014):*
+**Changes in SearchGUI 1.20.7 (August 30. 2014):**
 
  * FEATURE IMPROVEMENT: Changed the default PTM localization score to A-score for PeptideShaker.
 
@@ -385,7 +385,7 @@
 
 ----
 
-*Changes in SearchGUI 1.20.6 (August 29. 2014):*
+**Changes in SearchGUI 1.20.6 (August 29. 2014):**
 
  * BUG FIX: Fixed a bug with the tooltips for the PTMs in the Search Settings dialogs.
  * BUG FIX: Fixed a bug with the use of custom PTM patterns.
@@ -394,7 +394,7 @@
 
 ----
 
-*Changes in SearchGUI 1.20.5 (August 21. 2014):*
+**Changes in SearchGUI 1.20.5 (August 21. 2014):**
 
  * FEATURE IMPROVEMENT: Updated Ensembl genomes to release 23.
 
@@ -404,7 +404,7 @@
 
 ----
 
-*Changes in SearchGUI 1.20.4 (August 19. 2014):*
+**Changes in SearchGUI 1.20.4 (August 19. 2014):**
 
  * FEATURE IMPROVEMENT: Several fixes related to running PeptideShaker from SearchGUI.
  * FEATURE IMPROVEMENT: Added MS Amanda settings file to the zip file.
@@ -413,7 +413,7 @@
 
 ----
 
-*Changes in SearchGUI 1.20.3 (August 7. 2014):*
+**Changes in SearchGUI 1.20.3 (August 7. 2014):**
 
  * NEW FEATURE: Added PTM tooltips in the tables in the SearchSettings dialog.
 
@@ -424,7 +424,7 @@
 
 ----
 
-*Changes in SearchGUI 1.20.2 (August 1. 2014):*
+**Changes in SearchGUI 1.20.2 (August 1. 2014):**
 
  * FEATURE IMPROVEMENT: MyriMatch: Added an HCD option to the fragmentation rules.
  * FEATURE IMPROVEMENT: MyriMatch: Added the MaxPeakCount parameter to the advanced settings.
@@ -438,7 +438,7 @@
 
 ----
 
-*Changes in SearchGUI 1.20.1 (July 31. 2014):*
+**Changes in SearchGUI 1.20.1 (July 31. 2014):**
 
  * FEATURE IMPROVEMENT: Updated the included human gene and GO mappings to Ensembl version 75.
  * FEATURE IMPROVEMENT: Improved the way auto updating of GO and gene mappings are done when starting PeptideShaker from SearchGUI.
@@ -448,7 +448,7 @@
 
 ----
 
-*Changes in SearchGUI 1.20.0 (July 29. 2014):*
+**Changes in SearchGUI 1.20.0 (July 29. 2014):**
 
  * NEW FEATURE: Added support for MyriMatch.
  * NEW FEATURE: Added indicators of the supported platforms for each search engine.
@@ -463,7 +463,7 @@
 
 ----
 
-*Changes in SearchGUI 1.19.5 (June 25. 2014):*
+**Changes in SearchGUI 1.19.5 (June 25. 2014):**
 
  * FEATURE IMPROVEMENT: The search engines are now run in the order listed in the GUI.
  * FEATURE IMPROVEMENT: Improved the Unimod cv term mappings.
@@ -477,13 +477,13 @@
 
 ----
 
-*Changes in SearchGUI 1.19.4 (June 18. 2014):*
+**Changes in SearchGUI 1.19.4 (June 18. 2014):**
 
  * BUG FIX: Fixed a bug in the auto update functionality.
 
 ----
 
-*Changes in SearchGUI 1.19.3 (June 17. 2014):*
+**Changes in SearchGUI 1.19.3 (June 17. 2014):**
 
  * BUG FIX: Corrected typos in the help files.
  * BUG FIX: Fixed some typos in the error messages in the CLI.
@@ -492,7 +492,7 @@
 
 ----
 
-*Changes in SearchGUI 1.19.2 (June 13. 2014):*
+**Changes in SearchGUI 1.19.2 (June 13. 2014):**
 
  * NEW FEATURE: Updated MS Amanda to version 1.0.0.3196, which includes the MS Amanda version in the output file.
 
@@ -500,7 +500,7 @@
 
 ----
 
-*Changes in SearchGUI 1.19.1 (June 5. 2014):*
+**Changes in SearchGUI 1.19.1 (June 5. 2014):**
 
  * BUG FIX: Fixed a bug in the parsing of terminal modifications for MS Amanda.
  * BUG FIX: Fixed a bug where MS Amanda results files where not recognized if PeptideShaker was started from SearchGUI.
@@ -509,7 +509,7 @@
 
 ----
 
-*Changes in SearchGUI 1.19.0 (June 5. 2014):*
+**Changes in SearchGUI 1.19.0 (June 5. 2014):**
 
  * NEW FEATURE: Updated MS Amanda to version 1.0.0.3120, with extended enzyme support and a fix for fixed terminal PTMs.
  * NEW FEATURE: Added support for semi specific enzymes in MS Amanda.
@@ -528,7 +528,7 @@
 
 ----
 
-*Changes in SearchGUI 1.18.7 (May 20. 2014):*
+**Changes in SearchGUI 1.18.7 (May 20. 2014):**
 
  * BUG FIX: Fixed a bug with the gene/GO downloads for non-vertebrate species.
 
@@ -536,7 +536,7 @@
 
 ----
 
-*Changes in SearchGUI 1.18.6 (May 20. 2014):*
+**Changes in SearchGUI 1.18.6 (May 20. 2014):**
 
  * FEATURE IMPROVEMENT: Updated the Java Settings dialog.
 
@@ -544,7 +544,7 @@
 
 ----
 
-*Changes in SearchGUI 1.18.5 (May 14. 2014):*
+**Changes in SearchGUI 1.18.5 (May 14. 2014):**
 
  * NEW FEATURE: Updated MS-GF+ to version v10024, fixing an issue with using large memory.
 
@@ -557,7 +557,7 @@
 
 ----
 
-*Changes in SearchGUI 1.18.4 (May 4. 2014):*
+**Changes in SearchGUI 1.18.4 (May 4. 2014):**
 
  * NEW FEATURE: Made it possible to set the makeblastdb location in the GUI.
  * NEW FEATURE: Added support for 64 bit Linux for makeblastdb.
@@ -570,7 +570,7 @@
 
 ----
 
-*Changes in SearchGUI 1.18.3 (May 2. 2014):*
+**Changes in SearchGUI 1.18.3 (May 2. 2014):**
  
  * NEW FEATURE: Added command line support for setting the makeblastdb folder. 
  * NEW FEATURE: Added command line support for setting the decoy suffix tag when adding decoys using FastaCLI.
@@ -579,7 +579,7 @@
 
 ----
 
-*Changes in SearchGUI 1.18.2 (April 29. 2014):*
+**Changes in SearchGUI 1.18.2 (April 29. 2014):**
 
  * NEW FEATURE: Added new command line options for path configuration. 
  * NEW FEATURE: Added an option for turning the protein tree generation on/off from the command line.
@@ -594,13 +594,13 @@
 
 ----
 
-*Changes in SearchGUI 1.18.1 (April 12. 2014):*
+**Changes in SearchGUI 1.18.1 (April 12. 2014):**
 
  * BUG FIX: Fixed a bug in the modification mapping for MS Amanda where peptide and protein n terminal modifications were switched.
 
 ----
 
-*Changes in SearchGUI 1.18.0 (April 11. 2014):*
+**Changes in SearchGUI 1.18.0 (April 11. 2014):**
 
  * NEW FEATURE: Added support for MS Amanda for Windows (beta).
 
@@ -612,7 +612,7 @@
 
 ----
 
-*Changes in SearchGUI 1.17.3 (April 1. 2014):*
+**Changes in SearchGUI 1.17.3 (April 1. 2014):**
  
  * BUG FIX: Fixed a bug in the peptide to protein mapping where the final protein was not included.
 
@@ -620,7 +620,7 @@
 
 ----
 
-*Changes in SearchGUI 1.17.2 (March 27. 2014):*
+**Changes in SearchGUI 1.17.2 (March 27. 2014):**
 
  * NEW FEATURE: Updated MS-GF+ to version MS-GF+ Beta (v9979) (3/26/2014).
 
@@ -630,7 +630,7 @@
 
 ----
 
-*Changes in SearchGUI 1.17.1 (March 27. 2014):*
+**Changes in SearchGUI 1.17.1 (March 27. 2014):**
 
  * BUG FIX: Fixed a bug with using relative paths for the database file in the X!Tandem taxonomy file.
  * BUG FIX: Added the MS-GF+ parameters to the command lines shown when using SearchCLIdentificationParametersCLIParams.
@@ -641,7 +641,7 @@
 
 ----
 
-*Changes in SearchGUI 1.17.0 (March 26. 2014):*
+**Changes in SearchGUI 1.17.0 (March 26. 2014):**
 
  * NEW FEATURE: Added support for MS-GF+.
 
@@ -654,7 +654,7 @@
 
 ----
 
-*Changes in SearchGUI 1.16.4 (March 6. 2014):*
+**Changes in SearchGUI 1.16.4 (March 6. 2014):**
 
  * BUG FIX: Fixed a bug in the parsing of FASTA files with unknown headers.
  * BUG FIX: Fixed errors with the TMT 10-plex reporter ion masses.
@@ -663,7 +663,7 @@
 
 ----
 
-*Changes in SearchGUI 1.16.3 (March 3. 2014):*
+**Changes in SearchGUI 1.16.3 (March 3. 2014):**
 
  * FEATURE IMPROVEMENT: Mgf files are now checked for if they contain peaks at all.
  * FEATURE IMPROVEMENT: Updated the TMT modifications to support the new 10-plex TMT.
@@ -679,7 +679,7 @@
 
 ----
 
-*Changes in SearchGUI 1.16.2 (February 10. 2014):*
+**Changes in SearchGUI 1.16.2 (February 10. 2014):**
 
  * BUG FIX: Fixed a backwards compatibility issue with the refinement modifications.
  * BUG FIX: Made the identification parameters mandatory when using the SearchGUI command line.
@@ -688,7 +688,7 @@
 
 ----
 
-*Changes in SearchGUI 1.16.1 (February 8. 2014):*
+**Changes in SearchGUI 1.16.1 (February 8. 2014):**
 
  * BUG FIX: Fixed a memory issue occurring during the protein database loading for Mac and Linux.
  * BUG FIX: Fixed a bug in the command line where spectrum files where not closed and duplicated spectrum titles could not be corrected.
@@ -700,7 +700,7 @@
 
 ----
 
-*Changes in SearchGUI 1.16.0 (February 4. 2014):*
+**Changes in SearchGUI 1.16.0 (February 4. 2014):**
  
  * NEW FEATURE: Updated X!Tandem to version SLEDGEHAMMER (2013.09.01) for all platforms.
  * NEW FEATURE: The user can now decide how to handle duplicate spectrum titles: rename, remove or do nothing.
@@ -720,7 +720,7 @@
 
 ----
 
-*Changes in SearchGUI 1.15.2 (January 9. 2014):*
+**Changes in SearchGUI 1.15.2 (January 9. 2014):**
  * FEATURE IMPROVEMENT: The protein tree is now only created parallel with the searches if the provided memory is at least 4GB, to reduce the chance of memory issues occurring.
 
  * LIBRARY UPDATE: Updated utilities to version 3.20.3.
@@ -729,7 +729,7 @@ Download Count: 87 (68+15)
 
 ----
 
-*Changes in SearchGUI 1.15.1 (January 8. 2014):*
+**Changes in SearchGUI 1.15.1 (January 8. 2014):**
  * NEW FEATURE: The user can now click the spectrum text field to see and edit the list of selected files.
 
  * FEATURE IMPROVEMENT: Re-added the Save As option in the Search Settings dialog.
@@ -745,7 +745,7 @@ Download Count: 9 (7+2)
 
 ----
 
-*Changes in SearchGUI 1.15.0 (December 9. 2013):*
+**Changes in SearchGUI 1.15.0 (December 9. 2013):**
 
  * NEW FEATURE: The peptide to protein mapping needed in PeptideShaker is now generated parallel to the searches.
  * NEW FEATURE: Added command line support for FASTA file manipulation.
@@ -774,7 +774,7 @@ Download Count: 73 (53+20)
 
 ----
 
-*Changes in SearchGUI 1.14.4 (August 10. 2013):*
+**Changes in SearchGUI 1.14.4 (August 10. 2013):**
 
  * LIBRARY UPDATE: Updated utilities to version 3.14.19.
 
@@ -782,7 +782,7 @@ Download Count: 313 (234+79)
 
 ----
 
-*Changes in SearchGUI 1.14.3 (July 14. 2013):*
+**Changes in SearchGUI 1.14.3 (July 14. 2013):**
 
  * BUG FIX: Made the tool Java 6 compatible again.
  * LIBRARY UPDATE: Updated utilities to version 3.14.16.
@@ -791,7 +791,7 @@ Download Count: 91 (68+23)
 
 ----
 
-*Changes in SearchGUI 1.14.2 (July 9. 2013):*
+**Changes in SearchGUI 1.14.2 (July 9. 2013):**
 
  * BUG FIX: Fixed a bug in the command line where the process got stopped before the searches could get started.
  * LIBRARY UPDATE: Updated utilities to version 3.14.14.
@@ -800,7 +800,7 @@ Download Count: 34 (31+3)
 
 ----
 
-*Changes in SearchGUI 1.14.1 (July 4. 2013):*
+**Changes in SearchGUI 1.14.1 (July 4. 2013):**
 
  * NEW FEATURE: Extended the species support.
  * NEW FEATURE: Database details dialog.
@@ -814,7 +814,7 @@ Download Count: 29 (23+6)
 
 ----
 
-*Changes in SearchGUI 1.14.0 (June 19. 2013):*
+**Changes in SearchGUI 1.14.0 (June 19. 2013):**
 
  * NEW FEATURE: Updated X!Tandem to version Jackhammer (2013.6.15) for all platforms.
  * NEW FEATURE: Added the option of setting the number of threads to use, both from the GUI and from the command line.
@@ -834,7 +834,7 @@ Download Count: 98 (63+35)
 
 ----
 
-*Changes in SearchGUI 1.13.3 (June 1. 2013):*
+**Changes in SearchGUI 1.13.3 (June 1. 2013):**
  * NEW FEATURE: The species can now be set in the PeptideShakerSettingsDialog.
  * NEW FEATURE: Added a check for duplicate spectrum titles when selecting mgf files.
 
@@ -844,7 +844,7 @@ Download Count: 59 (43+16)
 
 ----
 
-*Changes in SearchGUI 1.13.2 (May 13. 2013):*
+**Changes in SearchGUI 1.13.2 (May 13. 2013):**
  * BUG FIX: Fixed a bug where white space was not allowed in the installation path.
  * LIBRARY UPDATE: Updated utilities to version 3.13.18.
 
@@ -852,7 +852,7 @@ Download Count: 68 (53+15)
 
 ----
 
-*Changes in SearchGUI 1.13.1 (May 12. 2013):*
+**Changes in SearchGUI 1.13.1 (May 12. 2013):**
  * BUG FIX: Fixed a bug related to setting the OMSSA modification indexes when running SearchGUI from the command line.
  * LIBRARY UPDATE: Updated utilities to version 3.13.17.
 
@@ -860,7 +860,7 @@ Download Count: 8 (6+2)
 
 ----
 
-*Changes in SearchGUI 1.13.0 (May 11. 2013):*
+**Changes in SearchGUI 1.13.0 (May 11. 2013):**
  * NEW FEATURE: Added MGF splitting options to the command line.
  * NEW FEATURE: The size of the MGF files is now also checked when using the PeptideShaker PRIDE Reshake feature.
 
@@ -880,7 +880,7 @@ Download Count: 7 (3+4)
 
 ----
 
-*Changes in SearchGUI 1.12.2 (April 2. 2013):*
+**Changes in SearchGUI 1.12.2 (April 2. 2013):**
  * BUG FIX: Fixed a problem with the renaming of X!Tandem files.
  * LIBRARY UPDATE: Updated utilities to version 3.11.29.
 
@@ -888,7 +888,7 @@ Download Count: 168 (128+40)
 
 ----
 
-*Changes in SearchGUI 1.12.1 (March 25. 2013):*
+**Changes in SearchGUI 1.12.1 (March 25. 2013):**
  * FEATURE IMPROVEMENT: The search report now includes the search parameters, and is also created when ran from the command line (but then with just the search parameters).
  * BUG FIX: Fixed a bug that made it impossible to change the memory settings. 
  * LIBRARY UPDATE: Updated utilities to version 3.11.27.
@@ -897,7 +897,7 @@ Download Count: 40 (28+12)
 
 ----
 
-*Changes in SearchGUI 1.12.0 (March 24. 2013):*
+**Changes in SearchGUI 1.12.0 (March 24. 2013):**
  * NEW FEATURE: Added command line options for setting the search engine locations.
 
  * FEATURE IMPROVEMENT: Updated X!Tandem to version CYCLONE (2013.2.01) for all platforms.
@@ -917,7 +917,7 @@ Download Count: 25 (20+5)
 
 ----
 
-*Changes in SearchGUI 1.11.0 (February 6. 2013):*
+**Changes in SearchGUI 1.11.0 (February 6. 2013):**
  * NEW FEATURE: Brand new more userfriendly frontend!
  * NEW FEATURE: Search results can now be automatically processed in PeptideShaker.
  * NEW FEATURE: Reimplemented the SearchGUI command line support from scratch. (http://code.google.com/p/searchgui/wiki/SearchCLI) 
@@ -948,14 +948,14 @@ Download Count: 414 (355+59)
 
 ----
 
-*Changes in SearchGUI 1.10.4 (September 15. 2012):*
+**Changes in SearchGUI 1.10.4 (September 15. 2012):**
  * LIBRARY UPDATE: Updated utilities to version 3.8.9, to be compatible with PeptideShaker 0.18.3.
 
 Download Count: 368 (284+84)
 
 ----
 
-*Changes in SearchGUI 1.10.3 (September 13. 2012):*
+**Changes in SearchGUI 1.10.3 (September 13. 2012):**
  * BUG FIX: SearchGUI no longer resets the PeptideShaker memory settings.
  * FEATURE IMPROVEMENT: The code now supports Maven 7.
  * LIBRARY UPDATE: Updated ols-dialog to version 3.4.0
@@ -967,7 +967,7 @@ Download Count: 26 (20+6)
 
 ----
 
-*Changes in SearchGUI 1.10.2 (September 7. 2012):*
+**Changes in SearchGUI 1.10.2 (September 7. 2012):**
  * FEATURE IMPROVEMENT: Minor fixes to make SearchGUI better compatible with PeptideShaker v0.18.0
  * BUG FIX: Fixed a path bug that occurred when running SearchGUI from PeptideShaker.
  * LIBRARY UPDATE: Updated utilities to version 3.8.6.
@@ -976,7 +976,7 @@ Download Count: 26 (23+3)
 
 ----
 
-*Changes in SearchGUI 1.10.1 (August 26. 2012):*
+**Changes in SearchGUI 1.10.1 (August 26. 2012):**
  * NEW FEATURE: The selected output folder can now be created if it does not already exist.
  * FEATURE IMPROVEMENT: Added right click Edit popup menus for the tables in the modification tab.
  * BUG FIX: Fixed an issue with the indexing of the FASTA file when appending decoys.
@@ -987,7 +987,7 @@ Download Count: 46 (39+7)
 
 ----
 
-*Changes in SearchGUI 1.10.0 (August 22. 2012):*
+**Changes in SearchGUI 1.10.0 (August 22. 2012):**
  * FEATURE IMPROVEMENT: Dramatically reduced the time required to index and split files, and add decoys.
  * FEATURE IMPROVEMENT: Improved the canceling of searches, such that the actual search processes are now canceled if the user clicks the cancel button.
  * FEATURE IMPROVEMENT: Set the default splitting limit to 1000 MB, and 25000 spectra per MGF file.
@@ -998,7 +998,7 @@ Download Count: 9 (5+4)
 
 ----
 
-*Changes in SearchGUI 1.9.0 (July 19. 2012):*
+**Changes in SearchGUI 1.9.0 (July 19. 2012):**
  * FEATURE IMPROVEMENT: Double clicking in the defaults PTM table now brings up the PTM details.
  * FEATURE IMPROVEMENT: Added a test so that the user does not load different mgf files with the same name.
  * FEATURE IMPROVEMENT: Re-indexes the mgf files if the indexes do not contain precursor intensities.
@@ -1013,7 +1013,7 @@ Download Count: 56 (38+18)
 
 ----
 
-*Changes in SearchGUI 1.8.9 (June 25. 2012):*
+**Changes in SearchGUI 1.8.9 (June 25. 2012):**
  * FEATURE IMPROVEMENT: The tool will now detect if the user tries to start it from within a zip file.
  * FEATURE IMPROVEMENT: Fixed the font color of the titled borders to look better when using Java 7.
  * BUG FIX: Made it possible to edit the user defined PTMs.
@@ -1024,7 +1024,7 @@ Download Count: 58 (51+7)
 
 ----
 
-*Changes in SearchGUI 1.8.8 (June 19. 2012):*
+**Changes in SearchGUI 1.8.8 (June 19. 2012):**
  * FEATURE IMPROVEMENT: File shortcuts (lnk files) are now shown in the file selection dialogs.
  * BUG FIX: Corrected a bug in the handling of neutral losses.
 
@@ -1032,7 +1032,7 @@ Download Count: 44 (41+3)
 
 ----
 
-*Changes in SearchGUI 1.8.7 (June 5. 2012):*
+**Changes in SearchGUI 1.8.7 (June 5. 2012):**
  * FEATURE IMPROVEMENT: Increased the default size before the user is asked if he/she wants to split mgf files (> 2 0000 MB, > 25 000 000 spectra).
  * BUG FIX: Fixed a thread issue that could cause the GUI to hang.
 
@@ -1040,7 +1040,7 @@ Download Count: 33 (25+8)
 
 ----
 
-*Changes in SearchGUI 1.8.6 (June 5. 2012):*
+**Changes in SearchGUI 1.8.6 (June 5. 2012):**
  * FEATURE IMPROVEMENT: Split the fragment ion types into forward (a,b,c) and backward (x,y,z) ions. (Such that the same ion type cannot be selected twice.)
  * LIBRARY UPDATE: Updated utilities to version 3.4.23.
 
@@ -1048,7 +1048,7 @@ Download Count: 3 (3+0)
 
 ----
 
-*Changes in SearchGUI 1.8.5 (May 10. 2012):*
+**Changes in SearchGUI 1.8.5 (May 10. 2012):**
  * FEATURE IMPROVEMENT: SearchGUI will not complain about the settings if a parameter file is loaded.
  * FEATURE IMPROVEMENT: Completed the missing help files.
  * FEATURE IMPROVEMENT: Displays in the search tab whether a file has been loaded or user settings used.
@@ -1058,7 +1058,7 @@ Download Count: 41 (37+7)
 
 ----
 
-*Changes in SearchGUI 1.8.4 (May 6. 2012):*
+**Changes in SearchGUI 1.8.4 (May 6. 2012):**
  * FEATURE IMPROVEMENT: Re-added the config settings to the Search tab.
  * BUG FIX: Fixed an issue with some missing icons in the PtmDialog resulting in an error opening the dialog.
  * LIBRARY UPDATE: Updated utilities to version 3.4.13.
@@ -1067,7 +1067,7 @@ Download Count: 16 (13+3)
 
 ----
 
-*Changes in SearchGUI 1.8.3 (April 28. 2012):*
+**Changes in SearchGUI 1.8.3 (April 28. 2012):**
  * FEATURE IMPROVEMENT: Made it possible to cancel processes related to reading FASTA sequences and adding decoy sequences.
  * FEATURE IMPROVEMENT: Improved the SearchGUI icon.
  * FEATURE IMPROVEMENT: Simplified the folder structure in the zip file.
@@ -1078,14 +1078,14 @@ Download Count: 17 (14+3)
 
 ----
 
-*Changes in SearchGUI 1.8.2 (April 18. 2012):*
+**Changes in SearchGUI 1.8.2 (April 18. 2012):**
  * BUG FIX: Fixed an issue with spaces in the splash screen graphics path on Windows. 
 
 Download Count: 22 (16+6)
 
 ----
 
-*Changes in SearchGUI 1.8.1 (April 18. 2012):*
+**Changes in SearchGUI 1.8.1 (April 18. 2012):**
  * NEW FEATURE: Added a SearchGUI splash screen.
  * FEATURE IMPROVEMENT: Cleaned up the folder structure in the zip file.
  * BUG FIX: Fixed a bug in the method for setting the path for the icon and target in the desktop shortcut that occurred when running SearchGUI from network drives.
@@ -1094,7 +1094,7 @@ Download Count: 1 (1+0)
 
 ----
 
-*Changes in SearchGUI 1.8 (April 16. 2012):*
+**Changes in SearchGUI 1.8 (April 16. 2012):**
  * NEW FEATURE: On Windows (on supported architectures) the user is now asked if a desktop shortcut should be added the first time he/she starts the tool.
  * NEW FEATURE: Included the neutral losses in X!Tandem.
  * NEW FEATURE: Added a README file.
@@ -1113,7 +1113,7 @@ Download Count: 5 (4+1)
 
 ----
 
-*Changes in SearchGUI 1.7.3 (February 20. 2012):*
+**Changes in SearchGUI 1.7.3 (February 20. 2012):**
  * FEATURE IMPROVEMENT: Extended the list of supported enzymes.
  * BUG FIX: Corrected a minor bug in the PTM search option.
  * LIBRARY UPDATE: Updated utilities to version 3.3.36.
@@ -1122,7 +1122,7 @@ Download Count: 101 (76+25)
 
 ----
 
-*Changes in SearchGUI 1.7.2 (February 6. 2012):*
+**Changes in SearchGUI 1.7.2 (February 6. 2012):**
  * BUG FIX: Minor fix to avoid issues in protein selection.
  * BUG FIX: Fixed a GUI bug in the Modification Editor where the next arrow turned into a previous arrow on mouse over.
  * LIBRARY UPDATE: Updated utilities to version 3.3.35.
@@ -1131,7 +1131,7 @@ Download Count: 74 (39+35)
 
 ----
 
-*Changes in SearchGUI 1.7.1 (January 16. 2012):*
+**Changes in SearchGUI 1.7.1 (January 16. 2012):**
  * BUG FIX: Added 'N' as a legal amino acid when adding user defined modifications.
  * LIBRARY UPDATE: Updated utilities to version 3.3.24.
 
@@ -1139,7 +1139,7 @@ Download Count: 35 (25+10)
 
 ----
 
-*Changes in SearchGUI 1.7 (January 13. 2012):*
+**Changes in SearchGUI 1.7 (January 13. 2012):**
  * NEW FEATURE: Updated the X!Tandem version to CYCLONE (2010.12.01) for Windows 32 and 64 bit.
  * NEW FEATURE: Allowed the user to manage modifications directly in the GUI.
  * FEATURE IMPROVEMENT: Improved the way missing ptms are handled.
@@ -1150,7 +1150,7 @@ Download Count: 10 (8+2)
 
 ----
 
-*Changes in SearchGUI 1.6.6 (January 6. 2012):*
+**Changes in SearchGUI 1.6.6 (January 6. 2012):**
  * BUG FIX: Fixed some minor formatting issues in the error messages.
  * BUG FIX: Fixed a bug with the indexing in the split mgf method.
  * LIBRARY UPDATE: Updated utilities to version 3.3.17.
@@ -1159,7 +1159,7 @@ Download Count: 16 (13+3)
 
 ----
 
-*Changes in SearchGUI 1.6.5 (January 4. 2012):*
+**Changes in SearchGUI 1.6.5 (January 4. 2012):**
  * NEW FEATURE: Added the possibility to split mgf files and to disable indexing.
  * FEATURE IMPROVEMENT: Extended the database help.
  * FEATURE IMPROVEMENT: Minor additions to the 'User-defined Modifications' part of the manual.
@@ -1170,7 +1170,7 @@ Download Count: 8 (5+3)
 
 ----
 
-*Changes in SearchGUI 1.6.4 (December 15. 2011):*
+**Changes in SearchGUI 1.6.4 (December 15. 2011):**
  * FEATURE IMPROVEMENT: Moved the database help to the SearchGUI home page.
  * BUG FIX: Fixed a bug where the progress bar stayed as indeterminate  (i.e., not showing the actual progress) when loading a FASTA file before adding decoy sequences.
  * LIBRARY UPDATE: Updated utilities to version 3.3.7.
@@ -1179,7 +1179,7 @@ Download Count: 26 (18+8)
 
 ----
 
-*Changes in SearchGUI 1.6.3 (December 7. 2011):*
+**Changes in SearchGUI 1.6.3 (December 7. 2011):**
  * NEW FEATURE: Added a database help link next to the decoy button, with database creation help.
  * NEW FEATURE: When selecting the FASTA file the file is now tested for if it seems to contain decoy sequences or not. If is doesn't the user is asked if he/she wants to add decoys.
  * FEATURE IMPROVEMENT: The enzymes are now sorted alphabetically.
@@ -1193,7 +1193,7 @@ Download Count: 17 (11+6)
 
 ----
 
-*Changes in SearchGUI 1.6.2 (November 19. 2011):*
+**Changes in SearchGUI 1.6.2 (November 19. 2011):**
  * FEATURE IMPROVEMENT: The checkForNewVersion method no longer displays the "SearchGUI failed to start" dialog if an Internet connection is not available.
  * BUG FIX: Updated the manual with a command line syntax fix.
  * LIBRARY UPDATE: Updated utilities to version 3.2.18.
@@ -1202,7 +1202,7 @@ Download Count: 30 (16+14)
 
 ----
 
-*Changes in SearchGUI 1.6.1 (September 10. 2011):*
+**Changes in SearchGUI 1.6.1 (September 10. 2011):**
  * FEATURE IMPROVEMENT: Reduced the default max memory setting to 1024M, to ensure that memory issues should not cause SearchGUI to not start.
  * FEATURE IMPROVEMENT: SearchGUI will now default to use the Java 64 bit version on Windows systems if detected.
  * LIBRARY UPDATE: Updated utilities to version 3.2.12.
@@ -1211,7 +1211,7 @@ Download Count: 109 (83+26)
 
 ----
 
-*Changes in SearchGUI 1.6 (August 18. 2011):*
+**Changes in SearchGUI 1.6 (August 18. 2011):**
  * NEW FEATURE: SearchGUI now indexes the MGF files in parallel with the searches for simpler access in other *compomics* software.
  * NEW FEATURE: FASTA files are now indexed and the sequences are not loaded into the memory anymore.
  * FEATURE IMPROVEMENT: Fixed some issues with the Linux support.
@@ -1221,14 +1221,14 @@ Download Count: 22 (18+4)
 
 ----
 
-*Changes in SearchGUI 1.5.3 (July 26. 2011):*
+**Changes in SearchGUI 1.5.3 (July 26. 2011):**
  * FEATURE IMPROVEMENT: FASTA files with white space in the files names will now be automatically renamed by replacing white space with {{{"_"}}}, as required by the makeblastdb command.
 
 Download Count: 27
 
 ----
 
-*Changes in SearchGUI 1.5.2 (July 25. 2011):*
+**Changes in SearchGUI 1.5.2 (July 25. 2011):**
  * NEW FEATURE: Added Linux 64 bit support for OMSSA and X!Tandem.
  * NEW FEATURE: Added a PeptideShaker link at the bottom of the Waiting dialog.
  * FEATURE IMPROVEMENT: Simplified the error message given if the tool fails to start.  
@@ -1243,7 +1243,7 @@ Download Count: 0
 
 ----
 
-*Changes in SearchGUI 1.5.1 (July 4. 2011):*
+**Changes in SearchGUI 1.5.1 (July 4. 2011):**
  * NEW FEATURE: The number of currently selected modifications are now displayed above the corresponding modification lists.
  * NEW FEATURE: Made it possible to resize the dialog.
  * FEATURE IMPROVEMENT: Increased the height of the dialog slightly so that the scroll bars in the modification lists are displayed correctly in the default size.
@@ -1253,7 +1253,7 @@ Download Count: 20
 
 ----
 
-*Changes in SearchGUI 1.5 (June 14. 2011):*
+**Changes in SearchGUI 1.5 (June 14. 2011):**
  * NEW FEATURE: Simple decoy databases creation.
  * NEW FEATURE: Possible to turn OMSSA charge detection on or off.
  * NEW FEATURE: Search parameters are now output in the result folder.
@@ -1274,7 +1274,7 @@ Download Count: 12
 
 ----
 
-*Changes in SearchGUI 1.4.2 (November 15. 2010):*
+**Changes in SearchGUI 1.4.2 (November 15. 2010):**
  * NEW FEATURE: Added tooltips to the modification lists showing modification mass, residues affected etc.
  * BUG FIX: Fixed a bug that occurred when switching between "Most Used Modifications" and "All Modifications" in the drop down menu.
 
@@ -1282,7 +1282,7 @@ Download Count: 128
 
 ----
 
-*Changes in SearchGUI 1.4.1 (November 9. 2010):*
+**Changes in SearchGUI 1.4.1 (November 9. 2010):**
  * NEW FEATURE: Added default versions of the search engines for Mac to the release.
  * NEW FEATURE: SearchGUI now defaults to the correct OS versions of OMSSA and XTandem at first startup.
  * FEATURE IMPROVEMENT: The permissions for the search engine (and makeblastdb) files are always set to 'executable' before being ran.
@@ -1295,7 +1295,7 @@ Download Count: 0
 
 ----
 
-*Changes in SearchGUI 1.4 (November 2. 2010):*
+**Changes in SearchGUI 1.4 (November 2. 2010):**
  * FEATURE IMPROVEMENT: Simpler selection of modifications.
  * FEATURE IMPROVEMENT: Improved graphical user interface.
  * FEATURE IMPROVEMENT: Redesigned the underlying architecture.
@@ -1305,14 +1305,14 @@ Download Count: 3
 
 ----
 
-*Changes in SearchGUI 1.3.3 (October 25. 2010):*
+**Changes in SearchGUI 1.3.3 (October 25. 2010):**
  * NEW FEATURE: Added command line support, i.e., SearchGUI can now be ran from the command line with parameters, and even without the GUI being displayed.
 
 Download Count: 2
 
 ----
 
-*Changes in SearchGUI 1.3.2 (September 3. 2010):*
+**Changes in SearchGUI 1.3.2 (September 3. 2010):**
  * BUG FIX: Fixed a bug in the return enzyme as a string for X!Tandem method. 
  * BUG FIX: Fixed a bug resulting the OMSSA modification files not being written to the results folder. 
  * BUG FIX: Fixed some typos in the XTandem XML file names.
@@ -1321,7 +1321,7 @@ Download Count: 15
 
 ----
 
-*Changes in SearchGUI 1.3.1 (September 2. 2010):*
+**Changes in SearchGUI 1.3.1 (September 2. 2010):**
  * NEW FEATURE: Added a test for new versions of SearchGUI when starting the tool.
  * FEATURE IMPROVEMENT: Updated Manual.
  * FEATURE IMPROVEMENT: Now uses makeblastdb instead of the deprecated formatdb. This also makes it possible to support Linux and Mac OSX versions of OMSSA without having to install this file manually.
@@ -1333,14 +1333,14 @@ Download Count: 0
 
 ----
 
-*Changes in SearchGUI 1.3 (August 31. 2010):*
+**Changes in SearchGUI 1.3 (August 31. 2010):**
  * FEATURE IMPROVEMENT: Added an error log feature, resulting in all SearchGUI errors ending up in the ErrorLog file in the conf folder.
 
 Download Count: 6
 
 ----
 
-*Changes in SearchGUI 1.2 (August 31. 2010):*
+**Changes in SearchGUI 1.2 (August 31. 2010):**
  * NEW FEATURE: It is now possible to start SearchGUI from another tools.
  * NEW FEATURE: New search parameters added: it is now possible to select the fragment ions to search for. 
  * NEW FEATURE: Additional parameters for OMSSA were added for ETD searches as well as no-enzyme and semi-tryptic searches.
@@ -1351,7 +1351,7 @@ Download Count: 1
 
 ----
 
-*Changes in SearchGUI 1.1 (August 23. 2010):*
+**Changes in SearchGUI 1.1 (August 23. 2010):**
  * The first public release of SearchGUI.
 
 Download Count: 4
