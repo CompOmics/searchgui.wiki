@@ -1,14 +1,14 @@
-# SearchCLI
+# SearchCLI [ ](# )
 
-=SearchGUI Command Line Interface=
+## SearchGUI Command Line Interface
 
 The command line interface to SearchGUI, referred to as SearchCLI, makes is easy to use SearchGUI in a command line setting, for example as part of a bigger software pipeline.
 
-SearchCLI searches spectrum files according to search parameters using [http://www.thegpm.org/tandem X!Tandem], [https://bix-lab.ucsd.edu/pages/viewpage.action?pageId=13533355 MS-GF+], [http://ms.imp.ac.at/?goto=msamanda MS Amanda], [http://forge.fenchurch.mc.vanderbilt.edu/scm/viewvc.php/*checkout*/trunk/doc/index.html?root=myrimatch MyriMatch], [http://comet-ms.sourceforge.net/ Comet], [http://cruxtoolkit.sourceforge.net Tide] and [http://www.ncbi.nlm.nih.gov/pubmed/15473683 OMSSA], and the results are X!Tandem .t.xml files, MS-GF+ .mzid files, MS Amanda .csv files, MyriMatch .mzid files, Comet .pep.xml files, Tide .txt and OMSSA .omx files.
+SearchCLI searches spectrum files according to search parameters using [X!Tandem](http://www.thegpm.org/tandem), [MS-GF+](https://bix-lab.ucsd.edu/pages/viewpage.action?pageId=13533355), [MS Amanda](http://ms.imp.ac.at/?goto=msamanda), [MyriMatch](http://forge.fenchurch.mc.vanderbilt.edu/scm/viewvc.php/*checkout*/trunk/doc/index.html?root=myrimatch), [Comet]http://comet-ms.sourceforge.net/), [Tide](http://cruxtoolkit.sourceforge.net) and [OMSSA](http://www.ncbi.nlm.nih.gov/pubmed/15473683), and the results are X!Tandem .t.xml files, MS-GF+ .mzid files, MS Amanda .csv files, MyriMatch .mzid files, Comet .pep.xml files, Tide .txt and OMSSA .omx files.
 
 Note that the spectra must be provided in the Mascot Generic File (mgf) format.
 
-The recommended way to generate an identification parameters file is via the SearchGUI graphical user interface. But the file can also be created using the [http://code.google.com/p/compomics-utilities/wiki/IdentificationParametersCLI IdentificationParametersCLI]. The folders used in the processing can be set via [#PathSettingsCLI PathSettingsCLI]. 
+The recommended way to generate an identification parameters file is via the SearchGUI graphical user interface. But the file can also be created using the [IdentificationParametersCLI](http://code.google.com/p/compomics-utilities/wiki/IdentificationParametersCLI). The folders used in the processing can be set via [PathSettingsCLI](#pathsettingscli). 
 
 *General command line*
 
@@ -19,12 +19,12 @@ java -cp SearchGUI-X.Y.Z.jar eu.isas.searchgui.cmd.SearchCLI [parameters]
 *Mandatory parameters*
 
 ```java
--spectrum_files	        Spectrum files (mgf format), comma separated list or an entire folder.
+-spectrum_files         Spectrum files (mgf format), comma separated list or an entire folder.
                         Example: "file1.mgf, file2.mgf". (See also MGF Splitting below.)
 
--output_folder		The output folder.
+-output_folder          The output folder.
 
--id_params	        A search parameters file. Generated from the GUI 
+-id_params              A search parameters file. Generated from the GUI 
                         or using the IdentificationParametersCLI.
 ```
 
@@ -128,7 +128,7 @@ java -cp SearchGUI-X.Y.Z.jar eu.isas.searchgui.cmd.SearchCLI [parameters]
                         (0: no, 1: yes, default is '0').
 ```
 
-[#SearchGUI_Command_Line_Interface Go to top of page]
+[Go to top of page](# )
 
 ----
 
@@ -166,7 +166,7 @@ java -cp SearchGUI-X.Y.Z.jar eu.isas.searchgui.cmd.PathSettingsCLI [parameters]
 -pride_annotation          Folder containing the PRIDE annotation preferences.
 ```
 
-[#SearchGUI_Command_Line_Interface Go to top of page]
+[Go to top of page](# )
 
 ----
 
@@ -178,7 +178,7 @@ When using comma separated lists as input for the mgf files please pay attention
 -spectrum_files "C:\..\file_1.mgf, C:\..\file_2.mgf"
 ```
 
-[#SearchGUI_Command_Line_Interface Go to top of page]
+[Go to top of page](# )
 
 ----
 
@@ -201,7 +201,7 @@ java -cp SearchGUI-X.Y.Z.jar eu.isas.searchgui.cmd.SearchCLI
 
 _Note that for readability the commands are here split over multiple lines. When used the commands should of course be single lines._
 
-[#SearchGUI_Command_Line_Interface Go to top of page]
+[Go to top of page](# )
 
 ----
 
@@ -229,7 +229,7 @@ java -cp SearchGUI-X.Y.Z.jar eu.isas.searchgui.cmd.FastaCLI [parameters]
 -decoy_suffix           Target decoy suffix, defaults to _concatenated_target_decoy.fasta.
 ```
 
-[#SearchGUI_Command_Line_Interface Go to top of page]
+[Go to top of page](# )
 
 ----
 
@@ -237,4 +237,4 @@ java -cp SearchGUI-X.Y.Z.jar eu.isas.searchgui.cmd.FastaCLI [parameters]
 
 If you experience any problems with the command line or have any suggestion please contact us via the [https://groups.google.com/group/peptide-shaker PeptideShaker mailing list].
 
-[#SearchGUI_Command_Line_Interface Go to top of page]
+[Go to top of page](# )
