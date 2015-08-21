@@ -10,13 +10,13 @@ Note that the spectra must be provided in the Mascot Generic File (mgf) format.
 
 The recommended way to generate an identification parameters file is via the SearchGUI graphical user interface. But the file can also be created using the [IdentificationParametersCLI](http://code.google.com/p/compomics-utilities/wiki/IdentificationParametersCLI). The folders used in the processing can be set via [PathSettingsCLI](#pathsettingscli). 
 
-*General command line*
+### General command line
 
 ```java
 java -cp SearchGUI-X.Y.Z.jar eu.isas.searchgui.cmd.SearchCLI [parameters]
 ```
 
-*Mandatory parameters*
+### Mandatory parameters
 
 ```java
 -spectrum_files         Spectrum files (mgf format), comma separated list or an entire folder.
@@ -28,7 +28,7 @@ java -cp SearchGUI-X.Y.Z.jar eu.isas.searchgui.cmd.SearchCLI [parameters]
                         or using the IdentificationParametersCLI.
 ```
 
-*Optional common parameters*
+### Optional common parameters
 
 ```java
 -xtandem                Turn the X!Tandem search on or off. 
@@ -61,7 +61,7 @@ java -cp SearchGUI-X.Y.Z.jar eu.isas.searchgui.cmd.SearchCLI [parameters]
 ```
 
 
-*Optional advanced parameters*
+### Optional advanced parameters
 
 ```java
 -xtandem_folder         The folder where X!Tandem is installed, defaults                        
@@ -111,7 +111,7 @@ java -cp SearchGUI-X.Y.Z.jar eu.isas.searchgui.cmd.SearchCLI [parameters]
                         encounter problems with the default configuration.
 ```
 
-*Optional output compression parameters*
+### Optional output compression parameters
 
 ```java
 -output_option          Optional result file compression:
@@ -132,22 +132,22 @@ java -cp SearchGUI-X.Y.Z.jar eu.isas.searchgui.cmd.SearchCLI [parameters]
 
 ----
 
-==PathSettingsCLI==
+## PathSettingsCLI
 
-*Standard command line*
+### Standard command line
 
 ```java
 java -cp SearchGUI-X.Y.Z.jar eu.isas.searchgui.cmd.PathSettingsCLI [parameters]
 ```
 
-*Generic temporary folder*
+### Generic temporary folder
 
 ```java
 -temp_folder               A folder for temporary file storage. Use only if 
                            you encounter problems with the default configuration.
 ```
 
-*Specific path setting*
+### Specific path setting
 
 ```java
 -comet_temp                Folder where Comet temporary files are stored.
@@ -170,7 +170,7 @@ java -cp SearchGUI-X.Y.Z.jar eu.isas.searchgui.cmd.PathSettingsCLI [parameters]
 
 ----
 
-==Comma Separated List==
+## Comma Separated List
 
 When using comma separated lists as input for the mgf files please pay attention to the quotes required. Surround the full content of the option in quotes and not the individual items:
 
@@ -182,13 +182,13 @@ When using comma separated lists as input for the mgf files please pay attention
 
 ----
 
-==MGF Splitting==
+## MGF Splitting
 
 If the provided MGF files become too big it can result in memory issues for the search engines, e.g., OMSSA often struggles with files bigger than 1GB. SearchGUI therefore provides an option to split the MGF files. This option should only be used if you are experiencing memory issues with the search engines, as it is always best to search the complete MGF files in a single search. However, if a tool such as [http://peptide-shaker.googlecode.com PeptideShaker] is used to combine the search results afterwards, the effects of the splitting should be minimal.
 
 The list of MGF files used in the search (after splitting) is always listed in the file output_folder\searchGUI_input.txt. Please refer to this file when forwarding the SearchGUI search results to [http://peptide-shaker.googlecode.com PeptideShaker].
 
-==Examples==
+## Examples
 
 Here is an example for Windows using a search parameters file. _X_, _Y_ and _Z_ have to be replaced by the actual version of SearchGUI and _my folder_ by the folder containing the desired files:
 
@@ -205,23 +205,23 @@ _Note that for readability the commands are here split over multiple lines. When
 
 ----
 
-==FASTA File Handling==
+## FASTA File Handling
 
 SearchGUI also has a separate FastaCLI command line for manipulating FASTA files.
 
-*General command line*
+### General command line
 
 ```java
 java -cp SearchGUI-X.Y.Z.jar eu.isas.searchgui.cmd.FastaCLI [parameters]
 ```
 
-*Mandatory parameters*
+### Mandatory parameters
 
 ```java
 -in                     The FASTA file.
 ```
 
-*Optional parameters*
+### Optional parameters
 
 ```java
 -decoy	                Create a concatenated target/decoy database.
@@ -233,8 +233,8 @@ java -cp SearchGUI-X.Y.Z.jar eu.isas.searchgui.cmd.FastaCLI [parameters]
 
 ----
 
-==Help==
+## Help
 
-If you experience any problems with the command line or have any suggestion please contact us via the [https://groups.google.com/group/peptide-shaker PeptideShaker mailing list].
+If you experience any problems with the command line or have any suggestion please contact us via the [PeptideShaker mailing list](https://groups.google.com/group/peptide-shaker).
 
 [Go to top of page](# )
