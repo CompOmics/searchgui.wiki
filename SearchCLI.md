@@ -4,7 +4,7 @@
 
 The command line interface to SearchGUI, referred to as SearchCLI, makes is easy to use SearchGUI in a command line setting, for example as part of a bigger software pipeline.
 
-SearchCLI searches spectrum files according to search parameters using [X!Tandem](http://www.thegpm.org/tandem), [MS-GF+](https://bix-lab.ucsd.edu/pages/viewpage.action?pageId=13533355), [MS Amanda](http://ms.imp.ac.at/?goto=msamanda), [MyriMatch](http://forge.fenchurch.mc.vanderbilt.edu/scm/viewvc.php/*checkout*/trunk/doc/index.html?root=myrimatch), [Comet]http://comet-ms.sourceforge.net/), [Tide](http://cruxtoolkit.sourceforge.net), [Andromeda](http://www.andromeda-search.org) and [OMSSA](http://www.ncbi.nlm.nih.gov/pubmed/15473683), and the results are X!Tandem .t.xml files, MS-GF+ .mzid files, MS Amanda .csv files, MyriMatch .mzid files, Comet .pep.xml files, Tide .txt, Andromeda .res files and OMSSA .omx files.
+SearchCLI searches spectrum files according to search parameters using [X!Tandem](http://www.thegpm.org/tandem), [MS-GF+](https://bix-lab.ucsd.edu/pages/viewpage.action?pageId=13533355), [MS Amanda](http://ms.imp.ac.at/?goto=msamanda), [MyriMatch](http://forge.fenchurch.mc.vanderbilt.edu/scm/viewvc.php/*checkout*/trunk/doc/index.html?root=myrimatch), [Comet](http://comet-ms.sourceforge.net/), [Tide](http://cruxtoolkit.sourceforge.net), [Andromeda](http://www.andromeda-search.org) and [OMSSA](http://www.ncbi.nlm.nih.gov/pubmed/15473683), and the results are X!Tandem .t.xml files, MS-GF+ .mzid files, MS Amanda .csv files, MyriMatch .mzid files, Comet .pep.xml files, Tide .txt, Andromeda .res files and OMSSA .omx files.
 
 Note that the spectra must be provided in the Mascot Generic File (mgf) format.
 
