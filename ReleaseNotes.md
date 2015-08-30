@@ -4,7 +4,7 @@
 
 **Changes in SearchGUI 2.0.1 (August 30. 2015):**
 
- * BUG FIX: Fixed a bug that cancelled the command line use.
+ * BUG FIX: Fixed a bug that canceled the command line use.
 
 ----
 
