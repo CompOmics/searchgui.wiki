@@ -6,7 +6,7 @@
 
  * BUG FIX: Fixed bugs in the search parameters where the advanced search engine settings had gone missing.
 
- * LIBRARY UPDATE: Updated utilities to version 4.0.11.
+ * LIBRARY UPDATE: Updated utilities to version 4.0.12.
 
 ----
 
