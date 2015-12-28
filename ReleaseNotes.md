@@ -2,6 +2,14 @@
 
 ----
 
+**Changes in SearchGUI 2.3.1 (December 28. 2015):**
+
+* BUG FIX: Fixed a bug in the creation of an identification settings file via the GUI.
+
+* LIBRARY UPDATE: Updated utilities to version 4.3.4.
+
+----
+
 **Changes in SearchGUI 2.3.0 (December 23. 2015):**
 
  * NEW FEATURE: A log folder can now be selected when operating in command line.
