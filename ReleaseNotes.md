@@ -2,8 +2,9 @@
 
 ----
 
-**Changes in SearchGUI 2.5.0 (Coming soon...):**
+**Changes in SearchGUI 2.5.0 (January 22. 2015):**
 
+* FEATURE IMPROVEMENT: Updated Comet to release 2015.02 rev. 5, improving the mgf parsing.
 * FEATURE IMPROVEMENT: Added support for Semi-GluC-(DE).
 
 * BUG FIX: Fixed an issue that resulted in the tool not starting if a custom Java home was set and it could not be found.
