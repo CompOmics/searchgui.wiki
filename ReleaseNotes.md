@@ -2,6 +2,15 @@
 
 ----
 
+**Changes in SearchGUI 2.8.2 (April 7. 2016):**
+
+* FEATURE IMPROVEMENT: Updated Comet to version 2016.01 rev. 2.
+ * For details, please see: http://comet-ms.sourceforge.net/release/release_201601/.
+
+* LIBRARY UPDATE: Updated utilities to version 4.5.11.
+
+----
+
 **Changes in SearchGUI 2.8.1 (April 1. 2016):**
 
 * FEATURE IMPROVEMENT: Updated Comet to version 2016.01 rev. 1.
