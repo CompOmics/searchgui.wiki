@@ -4,6 +4,8 @@
 
 **Changes in SearchGUI 2.8.3 (April 19. 2016):**
 
+* BUG FIX: Minor correction in the command line documentation of the identification parameters.
+
 * LIBRARY UPDATE: Updated utilities to version 4.5.12.
 
 ----
