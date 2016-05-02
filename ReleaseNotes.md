@@ -2,6 +2,14 @@
 
 ----
 
+**Changes in SearchGUI 2.8.5 (May 2. 2016):**
+
+* BUG FIX: Corrected a bug in the setting of the precursor mass filter. 
+
+* LIBRARY UPDATE: Updated utilities to version 4.5.16.
+
+----
+
 **Changes in SearchGUI 2.8.4 (April 20. 2016):**
 
  * BUG FIX: Fixed a bug in the Advanced Settings dialog for setting the max size of the mgf files before splitting.
