@@ -7,6 +7,7 @@
 * FEATURE IMPROVEMENT: Updated the Comet version with a minor patch that supports longer spectrum titles in mgf files.
 * FEATURE IMPROVEMENT: Added support for setting the Andromeda decoy mode (reverse or none, none is the new default). 
 * FEATURE IMPROVEMENT: Made it possible to set the Comet output type via the command line.
+* FEATURE IMPROVEMENT: Changed the default precursor mass range for Comet and MyriMatch to 600 - 5000.
 
 * BUG FIX: Fixed a bug in the SearchGUI to PeptideShaker link where there was a bug in the PeptideShaker command line.
 * BUG FIX: Fixed a bug in the output zipping per mgf file, where all the mgfs were added to each zip file.
