@@ -36,34 +36,34 @@ java -cp SearchGUI-X.Y.Z.jar eu.isas.searchgui.cmd.SearchCLI [parameters]
 
 ```java
 -xtandem                Turn the X!Tandem search on or off. 
-                        (1: on, 0: off, default is '1')
+                        (1: on, 0: off, default is '0')
 
 -myrimatch              Turn the MyriMatch search on or off. 
-                        (1: on, 0: off, default is '1')
+                        (1: on, 0: off, default is '0')
 
 -ms_amanda              Turn the MS Amanda search on or off. 
-                        (1: on, 0: off, default is '1')
+                        (1: on, 0: off, default is '0')
 
 -msgf                   Turn the MS-GF+ search on or off. 
-                        (1: on, 0: off, default is '1')
+                        (1: on, 0: off, default is '0')
 
 -omssa                  Turn the OMSSA search on or off. 
-                        (1: on, 0: off, default is '1')
+                        (1: on, 0: off, default is '0')
 
 -comet                  Turn the Comet search on or off. 
-                        (1: on, 0: off, default is '1')
+                        (1: on, 0: off, default is '0')
 
 -tide                   Turn the Tide search on or off. 
-                        (1: on, 0: off, default is '1')
+                        (1: on, 0: off, default is '0')
 
 -andromeda              Turn the Andromeda search on or off. 
-                        (1: on, 0: off, default is '1')
+                        (1: on, 0: off, default is '0')
 
 -novor                  Turn the Novor sequencing on or off. 
-                        (1: on, 0: off, default is '1')
+                        (1: on, 0: off, default is '0')
 
 -directag               Turn the DirecTag sequencing on or off. 
-                        (1: on, 0: off, default is '1')
+                        (1: on, 0: off, default is '0')
 ```
 
 
