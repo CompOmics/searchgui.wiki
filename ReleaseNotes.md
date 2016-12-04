@@ -2,6 +2,15 @@
 
 ----
 
+**Changes in SearchGUI 3.2.0 (November 4. 2016):**
+
+* FEATURE IMPROVEMENT: Extended and simplified the enzyme support.
+* FEATURE IMPROVEMENT: Improved the use of the cache.
+
+* LIBRARY UPDATE: Updated utilities to version 4.8.4.
+
+----
+
 **Changes in SearchGUI 3.1.4 (October 10. 2016):**
 
 * LIBRARY UPDATE: Updated utilities to version 4.7.5.
