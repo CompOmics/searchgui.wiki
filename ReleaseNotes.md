@@ -7,6 +7,7 @@
 * FEATURE IMPROVEMENT: Updated Ensembl to version 87.
 * FEATURE IMPROVEMENT: Updated Ensembl genomes to version 34.
 
+* BUG FIX: Fixed a bug in the command line setting of the missed cleavages and specificity.
 * BUG FIX: Fixed null pointers in the process builders when using unspecific and whole protein searches.
 
 * LIBRARY UPDATE: Updated utilities to version 4.8.7.
