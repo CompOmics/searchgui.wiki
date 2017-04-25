@@ -2,7 +2,7 @@
 
 ----
 
-**Changes in SearchGUI 3.2.17 (April 25. 2017):**
+**Changes in SearchGUI 3.2.14 (April 25. 2017):**
 
 * FEATURE IMPROVEMENT: Updated Ensembl Genomes to version 35. 
 
