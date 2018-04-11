@@ -2,7 +2,7 @@
 
 ----
 
-**Changes in SearchGUI 3.2.21 (April 11. 2018):**
+**Changes in SearchGUI 3.2.22 (April 11. 2018):**
 
 * FEATURE IMPROVEMENT: New Myrimatch Linux 64 version.
 * FEATURE IMPROVEMENT: Updated Comet to release 2017.01 rev. 3.
