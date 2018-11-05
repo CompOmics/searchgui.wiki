@@ -4,7 +4,7 @@
 
 **Changes in SearchGUI 3.3.6 (November 6. 2018):**
 
-* FEATURE IMPROVEMENT: Added support for TMT 10-plex.
+* FEATURE IMPROVEMENT: Added support for TMT 11-plex.
 * LIBRARY UPDATE: Updated utilities to version 4.12.10.
 
 ----
