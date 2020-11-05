@@ -2,6 +2,12 @@
 
 ----
 
+**Changes in SearchGUI 4.0.1 (November 5. 2020):**
+
+* FEATURE IMPROVEMENT: Added a missing underscore when naming the SearchGUI output file.
+
+----
+
 **Changes in SearchGUI 4.0.0 (November 4. 2020):**
 
 * NEW FEATURE: Added support for MetaMorpheus (version 0.0.312).
