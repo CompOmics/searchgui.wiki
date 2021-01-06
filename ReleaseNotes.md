@@ -4,7 +4,7 @@
 
 **Changes in SearchGUI 4.0.9 (January 6. 2020):**
 
-* FEATURE IMPROVEMENT: The temp folders for X! Tandem, MS Amanda, MS-GF+, Comet and MetaMorpheus can now be controlled via the new search_engine_temp option.
+* FEATURE IMPROVEMENT: The temp folders for X! Tandem, MS Amanda, MS-GF+, Comet, MetaMorpheus and Novor can now be controlled via the new search_engine_temp option.
 * BUG FIX: Fixed a bug in the MaxNumberNeutralLossModifications parameter for MS Amanda.
 * LIBRARY UPDATE: Updated utilities to version 5.0.5.
 
