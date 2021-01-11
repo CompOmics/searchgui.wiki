@@ -2,6 +2,12 @@
 
 ----
 
+**Changes in SearchGUI 4.0.11 (January 11. 2020):**
+
+* FEATURE IMPROVEMENT: Updated MS-GF+ to version 2021.01.08.
+
+---
+
 **Changes in SearchGUI 4.0.10 (January 7. 2020):**
 
 * FEATURE IMPROVEMENT: The temp folder for OMSSA can now also be controlled via the new search_engine_temp option.
