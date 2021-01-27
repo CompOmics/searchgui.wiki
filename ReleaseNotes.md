@@ -2,6 +2,12 @@
 
 ----
 
+**Changes in SearchGUI 4.0.15 (January 27. 2021):**
+
+* BUG FIX: Fixed a bug with the conversion of Bruker .d files.
+
+---
+
 **Changes in SearchGUI 4.0.14 (January 27. 2021):**
 
 * FEATURE IMPROVEMENT: Updated Comet to version 2020.01 rev. 2.
