@@ -2,6 +2,12 @@
 
 ----
 
+**Changes in SearchGUI 4.0.16 (January 27. 2021):**
+
+* BUG FIX: Fixed a bug in the check for new versions.
+
+---
+
 **Changes in SearchGUI 4.0.15 (January 27. 2021):**
 
 * BUG FIX: Fixed a bug with the conversion of Bruker .d files.
