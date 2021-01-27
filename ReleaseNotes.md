@@ -2,6 +2,12 @@
 
 ----
 
+**Changes in SearchGUI 4.0.17 (January 27. 2021):**
+
+* FEATURE IMPROVEMENT: Updated MetaMorpheus to version 0.0.313.
+
+---
+
 **Changes in SearchGUI 4.0.16 (January 27. 2021):**
 
 * BUG FIX: Fixed a bug in the check for new versions.
