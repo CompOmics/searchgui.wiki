@@ -2,6 +2,13 @@
 
 ----
 
+**Changes in SearchGUI 4.0.22 (March 10. 2021):**
+
+* BUG FIX: Fixed a bug with the fragmentation setting for MS-GF+ when using the command line.
+* LIBRARY UPDATE: Updated utilities to version 5.0.10.
+
+---
+
 **Changes in SearchGUI 4.0.21 (March 10. 2021):**
 
 * BUG FIX: Fixed a bug with the use of custom enzymes in MS-GF+.
