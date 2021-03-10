@@ -2,6 +2,12 @@
 
 ----
 
+**Changes in SearchGUI 4.0.21 (March 10. 2021):**
+
+* BUG FIX: Fixed a bug with the use of custom enzymes in MS-GF+.
+
+---
+
 **Changes in SearchGUI 4.0.20 (March 8. 2021):**
 
 * FEATURE IMPROVEMENT: Made the FASTA header parsing (slightly) more robust.
