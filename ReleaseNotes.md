@@ -8,6 +8,7 @@
 * FEATURE IMPROVEMENT: Updated MS-GF+ to version 2021.03.22.
 * FEATURE IMPROVEMENT: Updated MS Amanda to version 2.0.0.17442.
 * FEATURE IMPROVEMENT: Updated MetaMorpheus to version 0.0.316.
+* LIBRARY UPDATE: Updated utilities to version 5.0.12.
 
 ---
 
