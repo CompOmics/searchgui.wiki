@@ -2,6 +2,12 @@
 
 ----
 
+**Changes in SearchGUI 4.0.27 (April 13. 2021):**
+
+* NEW FEATURE: Added a new command line option (use_log_folder) that makes it possible to override the log folder and send the log details directly to the standard output.
+
+---
+
 **Changes in SearchGUI 4.0.26 (April 13. 2021):**
 
 * FEATURE IMPROVEMENT: Updated ThermoRawFileParser to version 1.3.3.
