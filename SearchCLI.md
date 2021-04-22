@@ -137,6 +137,8 @@ java -cp SearchGUI-X.Y.Z.jar eu.isas.searchgui.cmd.SearchCLI [parameters]
 ```java
 -output_default_name    Optional output default name, default is 'searchgui_out'.
 
+-output_gzip            Gzip result files (0: no, 1: yes, default is '1').
+
 -output_option          Optional result file compression:
                         0: Single zip file,
                         1: One zip file per mgf,
