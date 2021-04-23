@@ -264,6 +264,18 @@ java -cp SearchGUI-X.Y.Z.jar eu.isas.searchgui.cmd.FastaCLI [parameters]
 -decoy_suffix           Target decoy suffix, defaults to _concatenated_target_decoy.fasta.
 ```
 
+### Generic temporary folder
+
+```java
+-temp_folder               A folder for temporary file storage. Use only if 
+                           you encounter problems with the default configuration.
+
+-log                       Folder where the log files are written.
+
+-use_log_folder            Use the log folder. 0: write logs and errors to standard output, 
+                           1: use the log folder. Default: 1.
+```
+
 The PathSettingsCLI options can also be used directly as options to FastaCLI. 
 
 [Go to top of page](# )
