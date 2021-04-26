@@ -2,6 +2,12 @@
 
 ----
 
+**Changes in SearchGUI 4.0.31 (April 26. 2021):**
+
+* BUG FIX: Removed a custom settings file that caused the spectrum parsing to fail.
+
+---
+
 **Changes in SearchGUI 4.0.30 (April 26. 2021):**
 
 * BUG FIX: Fixed a backwards compatibility bug for the cms files.
