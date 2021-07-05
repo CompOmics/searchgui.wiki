@@ -4,7 +4,7 @@
 
 **Changes in SearchGUI 4.0.41 (July 5. 2021):**
 
-* BUG FIX: Fixed issues with the PTM mappings for Novor and Directag when running via the command line.
+* BUG FIX: Fixed issues with the PTM mappings for Novor and DirecTag when running via the command line.
 
 ---
 
