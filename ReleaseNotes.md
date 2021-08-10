@@ -4,7 +4,7 @@
 
 **Changes in SearchGUI 4.0.42 (August 10. 2021):**
 
-* Updated MetaMorpheus to version 0.0.319, adding the MinAllowedInternalFragmentLength parameter.
+* FEATURE IMPROVEMENT: Updated MetaMorpheus to version 0.0.319, adding the MinAllowedInternalFragmentLength parameter.
 * LIBRARY UPDATE: Updated utilities to version 5.0.25.
 
 ---
