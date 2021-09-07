@@ -5,7 +5,7 @@
 **Changes in SearchGUI 4.1.1 (September 7. 2021):**
 
 * FEATURE IMPROVEMENT: Updated MS-GF+ to version 2021.09.06.
-* LIBRARY UPDATE: Updated utilities to version 5.0.30.
+* LIBRARY UPDATE: Updated utilities to version 5.0.29.
 
 ---
 
