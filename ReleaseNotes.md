@@ -4,7 +4,7 @@
 
 **Changes in SearchGUI 4.1.8 (February 20. 2022):**
 
-* BUG FIX: Comet is no longer automatically disabled on Mac.
+* BUG FIX: Comet is no longer automatically disabled on Mac in the user interface.
 * BUG FIX: Fixed minor bugs in the secondary progress display.
 
 ---
