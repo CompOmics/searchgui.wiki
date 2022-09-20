@@ -4,7 +4,7 @@
 
 **Changes in SearchGUI 4.1.19 (September 20. 2022):**
 
-FEATURE IMPROVEMENT: Updated Ensembl to version 104 and Ensembl Genomes to version 51.
+* FEATURE IMPROVEMENT: Updated Ensembl to version 104 and Ensembl Genomes to version 51.
 
 ---
 
