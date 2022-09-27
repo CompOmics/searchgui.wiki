@@ -2,6 +2,12 @@
 
 ----
 
+**Changes in SearchGUI 4.1.21 (September 27. 2022):**
+
+* LIBRARY UPDATE: Updated utilities to version 5.0.46, updating from http to https in the software setup dialogs.
+
+---
+
 **Changes in SearchGUI 4.1.20 (September 27. 2022):**
 
 * BUG FIX: Fixed a bug in the Ensembl mappings.
