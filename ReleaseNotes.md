@@ -4,7 +4,7 @@
 
 **Changes in SearchGUI 4.1.24 (October 26. 2022):**
 
-* NEW FEATURE: Added support for the use of multiple enzymes, only supported by X! Tanden, Comet, MyriMatch and Andromeda.
+* NEW FEATURE: Added support for the use of multiple enzymes, only supported by X! Tandem, Comet, MyriMatch and Andromeda.
 * LIBRARY UPDATE: Updated ThermoRawFileParser to version 1.4.1.
 * LIBRARY UPDATE: Updated utilities to version 5.0.51.
 
