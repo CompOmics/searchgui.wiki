@@ -2,6 +2,12 @@
 
 ----
 
+**Changes in SearchGUI 4.2.4 (March 7. 2023):**
+
+* FEATURE IMPROVEMENT: Updated Sage to version 0.9.0 adding support for more enzyme types.
+
+---
+
 **Changes in SearchGUI 4.2.3 (March 7. 2023):**
 
 * FEATURE IMPROVEMENT: Improved the MS3 support when parsing mzML files.
