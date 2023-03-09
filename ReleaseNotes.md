@@ -2,6 +2,12 @@
 
 ----
 
+**Changes in SearchGUI 4.2.6 (March 9. 2023):**
+
+* FEATURE IMPROVEMENT: Updated Sage to version 0.9.3.
+
+---
+
 **Changes in SearchGUI 4.2.5 (March 8. 2023):**
 
 * FEATURE IMPROVEMENT: Updated Sage to version 0.9.1 adding support for more enzyme types.
