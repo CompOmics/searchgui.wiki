@@ -2,6 +2,13 @@
 
 ----
 
+**Changes in SearchGUI 4.2.7 (March 9. 2023):**
+
+* BUG FIX: Fixed a bug in the Sage TMT level setting. 
+* FEATURE IMPROVEMENT: Updated Sage to version 0.9.4.
+
+---
+
 **Changes in SearchGUI 4.2.6 (March 9. 2023):**
 
 * FEATURE IMPROVEMENT: Updated Sage to version 0.9.3.
