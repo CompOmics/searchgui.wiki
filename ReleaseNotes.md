@@ -2,6 +2,13 @@
 
 ----
 
+**Changes in SearchGUI 4.2.13 (May 17. 2023):**
+
+* FEATURE IMPROVEMENT: Updated Sage to version 0.13.0, adding support for more PTM types.
+* BUG FIX: Fixed a bug in the Tide temp folder deletion.
+
+---
+
 **Changes in SearchGUI 4.2.12 (May 11. 2023):**
 
 * BUG FIX: Fixed a bug in the command line parameter checks.
