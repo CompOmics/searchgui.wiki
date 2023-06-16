@@ -106,7 +106,7 @@ java -cp SearchGUI-X.Y.Z.jar eu.isas.searchgui.cmd.SearchCLI [parameters]
 -andromeda_folder       The folder where Andromeda is installed, defaults                        
                         to the provided version for the given OS.
 
--metamorpheus_folder    The folder where MetaMorpheus is installed, defaults                        
+-meta_morpheus_folder   The folder where MetaMorpheus is installed, defaults                        
                         to the provided version for the given OS.
 
 -sage_folder            The folder where Sage is installed, defaults                        
