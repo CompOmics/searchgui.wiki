@@ -2,6 +2,16 @@
 
 ----
 
+**Changes in SearchGUI 4.3.0 (September 28. 2023):**
+
+* FEATURE IMPROVEMENT: Updated Sage to version 0.14.3.
+* FEATURE IMPROVEMENT: Updated MetaMorpheus to version 1.0.4.
+* FEATURE IMPROVEMENT: Updated MS Amanda to version 3.0.21.049.
+* BUG FIX: Fixed an issue with setting the Tide index.
+* LIBRARY UPDATE: Updated utilities to version 5.1.3.
+
+---
+
 **Changes in SearchGUI 4.2.17 (June 27. 2023):**
 
 * FEATURE IMPROVEMENT: Updated Sage to version 0.13.3.
