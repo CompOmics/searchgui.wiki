@@ -2,6 +2,12 @@
 
 ----
 
+**Changes in SearchGUI 4.3.0 (October 4. 2023):**
+
+* BUG FIX: Fixed a potential null pointer in SearchCLI.
+
+---
+
 **Changes in SearchGUI 4.3.0 (September 28. 2023):**
 
 * FEATURE IMPROVEMENT: Updated Sage to version 0.14.3.
