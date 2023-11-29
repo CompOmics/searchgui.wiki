@@ -2,7 +2,14 @@
 
 ----
 
-**Changes in SearchGUI 4.3.0 (October 4. 2023):**
+**Changes in SearchGUI 4.3.2 (November 29. 2023):**
+
+* FEATURE IMPROVEMENT: Updated Ensembl to version 110 and Ensembl Genomes to version 57.
+* LIBRARY UPDATE: Updated utilities to version 5.1.4.
+
+---
+
+**Changes in SearchGUI 4.3.1 (October 4. 2023):**
 
 * BUG FIX: Fixed a potential null pointer in SearchCLI.
 
