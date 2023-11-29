@@ -4,7 +4,7 @@
 
 **Changes in SearchGUI 4.3.3 (November 29. 2023):**
 
-* FEATURE IMPROVEMENT: Fixed a bug in parsing organism names with trailing parenthesis information.
+* BUG FIX: Fixed a bug in parsing organism names with trailing parenthesis information.
 * LIBRARY UPDATE: Updated utilities to version 5.1.5.
 
 ---
