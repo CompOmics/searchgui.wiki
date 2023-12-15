@@ -2,7 +2,13 @@
 
 ----
 
-**Changes in SearchGUI 4.3.4 (December 25. 2023):**
+**Changes in SearchGUI 4.3.5 (December 15. 2023):**
+
+* FEATURE IMPROVEMENT: Updated MetaMorpheus to version 1.0.5.
+
+---
+
+**Changes in SearchGUI 4.3.4 (December 14. 2023):**
 
 * FEATURE IMPROVEMENT: Updated Sage to version 0.14.5.
 * LIBRARY UPDATE: Updated utilities to version 5.1.6.
