@@ -5,6 +5,7 @@
 **Changes in SearchGUI 4.3.6 (February 14. 2024):**
 
 * FEATURE IMPROVEMENT: Updated MS Amanda to version 3.0.21.532.
+* FEATURE IMPROVEMENT: MS Amanda now uses mzML files directly (and not via mgf).
 * FEATURE IMPROVEMENT: Updated Sage to version 0.14.6.
 * FEATURE IMPROVEMENT: Added support for more than one modification per residue for Sage.
 * LIBRARY UPDATE: Updated utilities to version 5.1.8.
