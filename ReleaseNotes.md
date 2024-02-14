@@ -2,6 +2,15 @@
 
 ----
 
+**Changes in SearchGUI 4.3.6 (February 14. 2024):**
+
+* FEATURE IMPROVEMENT: Updated MS Amanda to version 3.0.21.532.
+* FEATURE IMPROVEMENT: Updated Sage to version 0.14.6.
+* FEATURE IMPROVEMENT: Added support for more than one modification per residue for Sage.
+* LIBRARY UPDATE: Updated utilities to version 5.1.8.
+
+---
+
 **Changes in SearchGUI 4.3.5 (December 15. 2023):**
 
 * FEATURE IMPROVEMENT: Updated MetaMorpheus to version 1.0.5.
