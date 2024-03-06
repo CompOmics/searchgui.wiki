@@ -2,6 +2,16 @@
 
 ----
 
+**Changes in SearchGUI 4.3.7 (March 6. 2024):**
+
+* FEATURE IMPROVEMENT: Added support for more raw file types for msconvert, including .d folders.
+* FEATURE IMPROVEMENT: Added a method to control the behavior when SeachCLI completes or crashes.
+* BUG FIX: Fixed a bug in the Comet enzyme indexing where the last enzyme was ignored.
+* BUG FIX: Added the EBI repositories to the pom file.
+* LIBRARY UPDATE: Updated utilities to version 5.1.9.
+
+---
+
 **Changes in SearchGUI 4.3.6 (February 14. 2024):**
 
 * FEATURE IMPROVEMENT: Updated MS Amanda to version 3.0.21.532.
