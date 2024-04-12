@@ -2,6 +2,13 @@
 
 ----
 
+**Changes in SearchGUI 4.3.8 (March 12. 2024):**
+
+* FEATURE IMPROVEMENT: Added support for larger spectrum files.
+* LIBRARY UPDATE: Updated utilities to version 5.1.10.
+
+---
+
 **Changes in SearchGUI 4.3.7 (March 6. 2024):**
 
 * FEATURE IMPROVEMENT: Added support for more raw file types for msconvert, including .d folders.
