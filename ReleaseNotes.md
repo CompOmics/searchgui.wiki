@@ -2,7 +2,7 @@
 
 ----
 
-**Changes in SearchGUI 4.3.8 (March 12. 2024):**
+**Changes in SearchGUI 4.3.8 (April 12. 2024):**
 
 * FEATURE IMPROVEMENT: Added support for larger spectrum files.
 * LIBRARY UPDATE: Updated utilities to version 5.1.10.
