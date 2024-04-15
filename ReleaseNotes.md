@@ -2,6 +2,13 @@
 
 ----
 
+**Changes in SearchGUI 4.3.9 (April 15. 2024):**
+
+* FEATURE IMPROVEMENT: Updated Tide to version 4.2. 
+* LIBRARY UPDATE: Updated utilities to version 5.1.11.
+
+---
+
 **Changes in SearchGUI 4.3.8 (April 12. 2024):**
 
 * FEATURE IMPROVEMENT: Added support for larger spectrum files.
