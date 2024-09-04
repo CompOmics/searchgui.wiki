@@ -2,6 +2,17 @@
 
 ----
 
+**Changes in SearchGUI 4.3.10 (September 4. 2024):**
+
+* FEATURE IMPROVEMENT: Updated MS Amanda to version 3.0.22.071.
+* FEATURE IMPROVEMENT: Updated Comet to version 2024.01 rev. 1.
+* FEATURE IMPROVEMENT: Updated ThermoRawFileParser to version v1.4.4.
+* BUG FIX: Fixed an error with using fixed n-terminal PTMs in Sage.
+* BUG FIX: Fixed a bug in the Sage batch-size option.
+* LIBRARY UPDATE: Updated utilities to version 5.1.14.
+
+---
+
 **Changes in SearchGUI 4.3.9 (April 15. 2024):**
 
 * FEATURE IMPROVEMENT: Updated Tide to version 4.2. 
