@@ -2,6 +2,12 @@
 
 ----
 
+**Changes in SearchGUI 4.3.11 (September 19. 2024):**
+
+* FEATURE IMPROVEMENT: Updated MetaMorpheus to version 1.0.6.
+
+---
+
 **Changes in SearchGUI 4.3.10 (September 4. 2024):**
 
 * FEATURE IMPROVEMENT: Updated MS Amanda to version 3.0.22.071.
