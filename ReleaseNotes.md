@@ -5,6 +5,7 @@
 **Changes in SearchGUI 4.3.11 (September 19. 2024):**
 
 * FEATURE IMPROVEMENT: Updated MetaMorpheus to version 1.0.6.
+* LIBRARY UPDATE: Updated utilities to version 5.1.15.
 
 ---
 
