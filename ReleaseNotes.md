@@ -2,6 +2,12 @@
 
 ----
 
+**Changes in SearchGUI 4.3.13 (March 11. 2025):**
+
+* FEATURE IMPROVEMENT: Updated MetaMorpheus to version 1.0.8.
+
+---
+
 **Changes in SearchGUI 4.3.12 (March 3. 2025):**
 
 * FEATURE IMPROVEMENT: Updated Comet to version 2025.01 rev. 0.
