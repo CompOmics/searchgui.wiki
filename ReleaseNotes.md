@@ -2,6 +2,13 @@
 
 ----
 
+**Changes in SearchGUI 4.3.16 (August 15. 2025):**
+
+* FEATURE IMPROVEMENT: Updated Tide to version 4.3.1.
+* LIBRARY UPDATE: Updated utilities to version 5.1.17.
+
+---
+
 **Changes in SearchGUI 4.3.16 (August 12. 2025):**
 
 * FEATURE IMPROVEMENT: Updated Comet to version 2025.02 rev. 0.
