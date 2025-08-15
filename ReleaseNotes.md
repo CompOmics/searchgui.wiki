@@ -2,7 +2,7 @@
 
 ----
 
-**Changes in SearchGUI 4.3.16 (August 15. 2025):**
+**Changes in SearchGUI 4.3.17 (August 15. 2025):**
 
 * FEATURE IMPROVEMENT: Updated Tide to version 4.3.1.
 * LIBRARY UPDATE: Updated utilities to version 5.1.17.
